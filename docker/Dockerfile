@@ -18,7 +18,7 @@ RUN cmake -G "Unix Makefiles" -DUHDR_WRITE_XMP=ON \
     && cmake --build libultrahdr/build -j"$(nproc)"
 
 # ---- Stage 2: runtime -------------------------------------------------------
-FROM python:3.15.3-alpine@sha256:f45f653bdb4fe612ace86462b88f185fbcd54d2a000bff80be87fc09e1605732 AS base
+FROM python:3.15.3-alpine@sha256:13776e2caf0d34b5e76aedb7cec8682d4912b694e2cfda15ec7391124c1d211b AS base
 
 # apk upgrade pulls Alpine security fixes released after the base image was built.
 RUN apk upgrade --no-cache \
